@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC Guide — Сравнение конфигураций</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="main.html" class="logo">
+      <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="3" y="4" width="26" height="24" rx="4" fill="#29292e" stroke="#ff6b00" stroke-width="2"/>
+        <rect x="9" y="10" width="14" height="12" rx="2" fill="#1a1a1e" stroke="#00e676" stroke-width="2"/>
+      </svg>
+      PC <span>Inside</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="main.html">Главная</a></li>
+        <li><a href="components.html">Комплектующие</a></li>
+        <li><a href="specs.html" class="active">Сравнение и сборки</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Сравнение конфигураций ПК</h1>
+    <p>Выберите уровень сборки под повседневные задачи, монтаж и работу с графикой или современные игры.</p>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Параметр / узел</th>
+            <th>Офис и учёба</th>
+            <th>Универсальный</th>
+            <th>Игровой и студии</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Процессор (CPU)</td>
+            <td>Базовый 4–6 ядер</td>
+            <td>Средний 6–8 ядер</td>
+            <td>Мощный 8–16+ ядер</td>
+          </tr>
+          <tr>
+            <td>Графика</td>
+            <td>Встроенная (iGPU)</td>
+            <td>Встроенная или начальная</td>
+            <td>Дискретная видеокарта</td>
+          </tr>
+          <tr>
+            <td>Оперативная память</td>
+            <td>16 ГБ</td>
+            <td>16–32 ГБ</td>
+            <td>32–64 ГБ</td>
+          </tr>
+          <tr>
+            <td>Накопитель</td>
+            <td>SSD 512 ГБ</td>
+            <td>NVMe SSD 1 ТБ</td>
+            <td>NVMe SSD 1–2+ ТБ</td>
+          </tr>
+          <tr>
+            <td>Встроенные звук и сеть</td>
+            <td>На плате</td>
+            <td>На плате</td>
+            <td>На плате (часто 2.5GbE / Wi-Fi)</td>
+          </tr>
+          <tr>
+            <td>Охлаждение</td>
+            <td>Базовый кулер</td>
+            <td>Башенный кулер</td>
+            <td>Мощный кулер или СЖО</td>
+          </tr>
+          <tr>
+            <td>Блок питания</td>
+            <td>350–450 Вт</td>
+            <td>550–650 Вт</td>
+            <td>750–850+ Вт</td>
+          </tr>
+          <tr>
+            <td><strong>Главный акцент</strong></td>
+            <td><strong>Тишина и цена</strong></td>
+            <td><strong>Баланс задач</strong></td>
+            <td><strong>Максимум FPS и рендер</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Раздел</strong></td>
+            <td><a href="#steps" class="btn btn-secondary">К проверке</a></td>
+            <td><a href="#steps" class="btn">К проверке</a></td>
+            <td><a href="#steps" class="btn btn-secondary">К проверке</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">На что смотреть при выборе</h2>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Совместимость платы и CPU</h3>
+        <p>Сокет процессора, версия BIOS и система питания должны подходить под выбранный чип.</p>
+      </div>
+      <div class="card">
+        <h3>ОЗУ и накопители</h3>
+        <p>Для комфортной работы сейчас лучше брать от 16 ГБ ОЗУ и быстрый SSD под систему.</p>
+      </div>
+      <div class="card">
+        <h3>Питание и корпус</h3>
+        <p>Блок питания должен иметь запас по мощности, а корпус — вмещать видеокарту и кулер.</p>
+      </div>
+    </div>
+
+    <div id="steps" class="info-block">
+      <h2>Порядок сборки ПК</h2>
+
+      <h3>Шаг 1: Подготовка платы</h3>
+      <p>Установите процессор в сокет, поставьте оперативную память и M.2 SSD на материнскую плату до монтажа в корпус.</p>
+
+      <h3>Шаг 2: Установка в корпус и питание</h3>
+      <p>Закрепите плату на стойках, установите блок питания, видеокарту и охлаждение, аккуратно разведите кабели.</p>
+
+      <h3>Шаг 3: Первый запуск</h3>
+      <p>Подключите монитор, клавиатуру и питание, зайдите в UEFI, проверьте температуры и установите систему.</p>
+    </div>
+
+    <div class="info-block">
+      <h2>Дополнительные элементы</h2>
+      <p>Внутри корпуса также могут стоять карты расширения (Wi-Fi, звуковые карты, карты захвата) и дополнительные корпусные вентиляторы.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 PC Inside.</p>
+  </footer>
+
+</body>
+</html>
